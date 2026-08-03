@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration System</h1>
+
+        <div class="form">
+
+            <input type="text" id="studentId" placeholder="Student ID">
+
+            <input type="text" id="fullName" placeholder="Full Name">
+
+            <input type="number" id="age" placeholder="Age">
+
+            <input type="text" id="department" placeholder="Department">
+
+            <input type="email" id="email" placeholder="Email">
+
+            <button id="addBtn">Add Student</button>
+
+        </div>
+
+        <br>
+
+        <input type="text" id="search" placeholder="Search Student by Name">
+
+        <br><br>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Department</th>
+                    <th>Email</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="studentTable">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
